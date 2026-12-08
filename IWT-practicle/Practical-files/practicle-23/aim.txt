@@ -1,0 +1,1 @@
+To develop and deploy a complete responsive website integrating HTML5, CSS3 and Bootstrap, including website design, testing, optimization and deployment techniques as a mini project.

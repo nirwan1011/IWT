@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile - Chitkara University</title>
+
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            color: #333;
+            margin: 20px;
+        }
+
+        /* Element Selector */
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        /* Class Selector */
+        .profile {
+            background-color: white;
+            padding: 20px;
+            width: 60%;
+            margin: auto;
+            border: 2px solid #243b55;
+            border-radius: 10px;
+        }
+
+        /* ID Selector */
+        #student-name {
+            color: green;
+            font-size: 25px;
+        }
+
+        /* Attribute Selector */
+        input[type="email"] {
+            border: 2px solid blue;
+            padding: 8px;
+        }
+
+        /* Combined Selector */
+        .profile p {
+            font-size: 17px;
+            line-height: 1.5;
+        }
+
+        /* Specificity */
+        p {
+            color: gray;
+        }
+
+        .highlight {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Inheritance */
+        .profile {
+            font-family: Georgia, serif;
+        }
+
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Chitkara University</h1>
+
+    <div class="profile">
+
+        <h2>Student Profile</h2>
+
+        <h3 id="student-name">Nirwan Singla</h3>
+
+        <p>Course: B.Tech Computer Science</p>
+
+        <p>University: Chitkara University</p>
+
+        <p>Semester: First Semester</p>
+
+        <p class="highlight">
+            Welcome to My Student Profile!
+        </p>
+
+        <label for="email">Email Address:</label>
+        <br><br>
+
+        <input type="email" id="email"
+               placeholder="Enter your email">
+
+        <br><br>
+
+        <button>Submit</button>
+
+    </div>
+
+</body>
+</html>
+ 

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animation - Chitkara University</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header {
+            background-color: #243b55;
+            color: white;
+            padding: 20px;
+        }
+
+        h1 {
+            animation: headingMove 2s infinite alternate;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background-color: white;
+            width: 220px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px gray;
+            transition: transform 0.5s, box-shadow 0.5s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 8px 16px gray;
+        }
+
+        .image {
+            width: 150px;
+            height: 120px;
+            background-color: #dbeafe;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 50px;
+            transition: transform 0.5s;
+        }
+
+        .image:hover {
+            transform: rotate(10deg);
+        }
+
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.5s, transform 0.5s;
+        }
+
+        button:hover {
+            background-color: green;
+            transform: scale(1.1);
+        }
+
+        .animated-box {
+            width: 80px;
+            height: 80px;
+            background-color: orange;
+            margin: 30px auto;
+            animation: rotateBox 3s infinite;
+        }
+
+        @keyframes rotateBox {
+            0% {
+                transform: rotate(0deg);
+                border-radius: 0;
+            }
+
+            50% {
+                transform: rotate(180deg);
+                border-radius: 50%;
+            }
+
+            100% {
+                transform: rotate(360deg);
+                border-radius: 0;
+            }
+        }
+
+        @keyframes headingMove {
+            from {
+                color: white;
+                transform: translateX(-20px);
+            }
+
+            to {
+                color: yellow;
+                transform: translateX(20px);
+            }
+        }
+
+        footer {
+            background-color: #243b55;
+            color: white;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Chitkara University</h1>
+        <p>CSS Transforms, Transitions and Animations</p>
+    </header>
+
+    <h2>Our Courses</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="image">💻</div>
+            <h3>Computer Science</h3>
+            <p>Learn programming and modern technologies.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <div class="image">📱</div>
+            <h3>Information Technology</h3>
+            <p>Explore web development and IT skills.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <div class="image">⚙️</div>
+            <h3>Mechanical Engineering</h3>
+            <p>Learn engineering and machine design.</p>
+            <button>Explore</button>
+        </div>
+
+    </div>
+
+    <h2>CSS Keyframe Animation</h2>
+
+    <div class="animated-box"></div>
+
+    <footer>
+        <p>© 2026 Chitkara University. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

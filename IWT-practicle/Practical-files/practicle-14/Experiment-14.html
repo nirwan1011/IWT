@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu - Chitkara University</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        .menu-container {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .menu-item {
+            background-color: white;
+            width: 220px;
+            padding: 20px;
+            border: 2px solid #243b55;
+            border-radius: 10px;
+            text-align: center;
+            flex: 1 1 200px;
+            max-width: 250px;
+        }
+
+        .menu-item h2 {
+            color: green;
+        }
+
+        .menu-item p {
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .price {
+            color: red;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: green;
+        }
+
+        @media (max-width: 600px) {
+            .menu-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .menu-item {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Chitkara University Food Menu</h1>
+
+    <div class="menu-container">
+
+        <div class="menu-item">
+            <h2>Pizza</h2>
+            <p>Delicious cheese pizza with fresh vegetables.</p>
+            <p class="price">₹150</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="menu-item">
+            <h2>Burger</h2>
+            <p>Fresh burger with cheese and crispy vegetables.</p>
+            <p class="price">₹100</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="menu-item">
+            <h2>Sandwich</h2>
+            <p>Healthy sandwich with fresh vegetables.</p>
+            <p class="price">₹80</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="menu-item">
+            <h2>Cold Coffee</h2>
+            <p>Refreshing cold coffee with creamy milk.</p>
+            <p class="price">₹60</p>
+            <button>Order Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

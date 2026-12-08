@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Student Webpage</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f2f2;
+            color: #333;
+        }
+
+        header, footer {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav {
+            background-color: #141e30;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+        }
+
+        a:focus, button:focus, input:focus {
+            outline: 3px solid orange;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+        }
+
+        img {
+            width: 200px;
+            height: auto;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, textarea {
+            padding: 8px;
+            width: 90%;
+            max-width: 400px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #243b55;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="#main-content">Skip to Main Content</a>
+
+    <header>
+        <h1>Chitkara Universty</h1>
+        <p>Welcome to Our College Website</p>
+    </header>
+
+    <nav aria-label="Main Navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main id="main-content">
+
+        <section id="home">
+            <h2>Welcome Students</h2>
+            <img src="https://www.chitkara.edu.in/wp-content/themes/chitkara/images/2026/about/infrastructure/Campus%20Infrastructure-student-life-pic01.webp"
+                 alt="College building with campus entrance">
+            <p>Welcome to Chitkara Universty student portal.</p>
+        </section>
+
+        <section id="about">
+            <h2>About Our College</h2>
+            <p>Our college provides quality education
+               and various learning opportunities.</p>
+        </section>
+
+        <section id="courses">
+            <h2>Available Courses</h2>
+            <ul>
+                <li>Computer Science</li>
+                <li>Information Technology</li>
+                <li>Mechanical Engineering</li>
+                <li>Electrical Engineering</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Student Contact Form</h2>
+
+            <form>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name"
+                       name="name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email"
+                       name="email" required>
+
+                <label for="message">Your Message:</label>
+                <textarea id="message"
+                          name="message" rows="4"></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Chitkara Universty. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

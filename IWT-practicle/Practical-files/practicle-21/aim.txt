@@ -1,0 +1,1 @@
+To deploy a tested and optimized static website on GitHub Pages by creating and configuring a GitHub repository and uploading the required website files.

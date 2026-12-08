@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Cards - Chitkara University</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            height: 320px;
+            padding: 20px;
+            margin: 10px;
+            border: 2px solid #243b55;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .card h2 {
+            color: darkblue;
+        }
+
+        .card p {
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .card button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .card button:hover {
+            background-color: darkblue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Chitkara University Products</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Laptop</h2>
+            <p>High-performance laptop for students and professionals.</p>
+            <h3>Price: ₹50,000</h3>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <h2>Smartphone</h2>
+            <p>Latest smartphone with advanced features and technology.</p>
+            <h3>Price: ₹20,000</h3>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <h2>Headphones</h2>
+            <p>Comfortable headphones with high-quality sound.</p>
+            <h3>Price: ₹2,000</h3>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
